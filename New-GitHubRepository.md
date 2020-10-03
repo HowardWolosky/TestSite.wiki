@@ -1,7 +1,6 @@
 ---
 external help file: PowerShellForGitHub-help.xml
 Module Name: PowerShellForGitHub
-online version:
 schema: 2.0.0
 ---
 

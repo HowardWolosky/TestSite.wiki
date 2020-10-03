@@ -12,401 +12,410 @@ Locale: en-US
 
 ## PowerShellForGitHub Cmdlets
 ### [Add-GitHubAssignee](Add-GitHubAssignee.md)
-{{ Fill in the Description }}
 
-### [Add-GitHubIssueLabel](Add-GitHubIssueLabel.md)
-{{ Fill in the Description }}
-
-### [Backup-GitHubConfiguration](Backup-GitHubConfiguration.md)
-{{ Fill in the Description }}
-
-### [Clear-GitHubAuthentication](Clear-GitHubAuthentication.md)
-{{ Fill in the Description }}
-
-### [ConvertFrom-GitHubMarkdown](ConvertFrom-GitHubMarkdown.md)
-{{ Fill in the Description }}
-
-### [Get-GitHubConfiguration](Get-GitHubConfiguration.md)
-{{ Fill in the Description }}
-
-### [Get-GitHubEmoji](Get-GitHubEmoji.md)
-{{ Fill in the Description }}
-
-### [Get-GitHubRateLimit](Get-GitHubRateLimit.md)
-{{ Fill in the Description }}
-
-### [Group-GitHubIssue](Group-GitHubIssue.md)
-{{ Fill in the Description }}
-
-### [Group-GitHubPullRequest](Group-GitHubPullRequest.md)
-{{ Fill in the Description }}
-
-### [Invoke-GHRestMethod](Invoke-GHRestMethod.md)
-{{ Fill in the Description }}
-
-### [Invoke-GHRestMethodMultipleResult](Invoke-GHRestMethodMultipleResult.md)
-{{ Fill in the Description }}
-
-### [Join-GitHubUri](Join-GitHubUri.md)
-{{ Fill in the Description }}
-
-### [New-GitHubTeam](New-GitHubTeam.md)
-{{ Fill in the Description }}
-
-### [Remove-GitHubAssignee](Remove-GitHubAssignee.md)
-{{ Fill in the Description }}
-
-### [Remove-GitHubGistFile](Remove-GitHubGistFile.md)
-{{ Fill in the Description }}
-
-### [Reset-GitHubConfiguration](Reset-GitHubConfiguration.md)
-{{ Fill in the Description }}
-
-### [Restore-GitHubConfiguration](Restore-GitHubConfiguration.md)
-{{ Fill in the Description }}
-
-### [Set-GitHubAuthentication](Set-GitHubAuthentication.md)
-{{ Fill in the Description }}
-
-### [Set-GitHubConfiguration](Set-GitHubConfiguration.md)
-{{ Fill in the Description }}
-
-### [Set-GitHubGistFile](Set-GitHubGistFile.md)
-{{ Fill in the Description }}
-
-### [Set-GitHubIssueLabel](Set-GitHubIssueLabel.md)
-{{ Fill in the Description }}
-
-### [Set-GitHubProfile](Set-GitHubProfile.md)
-{{ Fill in the Description }}
-
-### [Set-GitHubRepositoryTopic](Set-GitHubRepositoryTopic.md)
-{{ Fill in the Description }}
-
-### [Test-GitHubAuthenticationConfigured](Test-GitHubAuthenticationConfigured.md)
-{{ Fill in the Description }}
 
 ### [Add-GitHubGistStar](Add-GitHubGistStar.md)
-{{ Fill in the Description }}
+Star a gist from GitHub.
+
+### [Add-GitHubIssueLabel](Add-GitHubIssueLabel.md)
+
+
+### [Backup-GitHubConfiguration](Backup-GitHubConfiguration.md)
+Exports the user's current configuration file.
+
+### [Clear-GitHubAuthentication](Clear-GitHubAuthentication.md)
+Clears out any GitHub API token from memory, as well as from local file storage.
+
+### [ConvertFrom-GitHubMarkdown](ConvertFrom-GitHubMarkdown.md)
+Converts arbitrary Markdown into HTML.
 
 ### [Copy-GitHubGist](Copy-GitHubGist.md)
-{{ Fill in the Description }}
+Forks a gist from GitHub.
 
 ### [Disable-GitHubRepositorySecurityFix](Disable-GitHubRepositorySecurityFix.md)
-{{ Fill in the Description }}
+Disables automated security fixes for a repository on GitHub.
 
 ### [Disable-GitHubRepositoryVulnerabilityAlert](Disable-GitHubRepositoryVulnerabilityAlert.md)
-{{ Fill in the Description }}
+Disables vulnerability alerts for a repository on GitHub.
 
 ### [Enable-GitHubRepositorySecurityFix](Enable-GitHubRepositorySecurityFix.md)
-{{ Fill in the Description }}
+Enables automated security fixes for a repository on GitHub.
 
 ### [Enable-GitHubRepositoryVulnerabilityAlert](Enable-GitHubRepositoryVulnerabilityAlert.md)
-{{ Fill in the Description }}
+Enables vulnerability alerts for a repository on GitHub.
 
 ### [Get-GitHubAssignee](Get-GitHubAssignee.md)
-{{ Fill in the Description }}
+
 
 ### [Get-GitHubCloneTraffic](Get-GitHubCloneTraffic.md)
-{{ Fill in the Description }}
+Get the total number of clones and breakdown per day or week for the last 14 days for the
+given GitHub Repository.
 
 ### [Get-GitHubCodeOfConduct](Get-GitHubCodeOfConduct.md)
-{{ Fill in the Description }}
+Gets Codes of Conduct or a specific Code of Conduct from GitHub.
+
+### [Get-GitHubConfiguration](Get-GitHubConfiguration.md)
+Gets the currently configured value for the requested configuration setting.
 
 ### [Get-GitHubContent](Get-GitHubContent.md)
-{{ Fill in the Description }}
+Retrieve the contents of a file or directory in a repository on GitHub.
+
+### [Get-GitHubEmoji](Get-GitHubEmoji.md)
+Gets all the emojis available to use on GitHub.
 
 ### [Get-GitHubEvent](Get-GitHubEvent.md)
-{{ Fill in the Description }}
+
 
 ### [Get-GitHubGist](Get-GitHubGist.md)
-{{ Fill in the Description }}
+Retrieves gist information from GitHub.
 
 ### [Get-GitHubGistComment](Get-GitHubGistComment.md)
-{{ Fill in the Description }}
+Retrieves comments for a specific gist from GitHub.
 
 ### [Get-GitHubGitIgnore](Get-GitHubGitIgnore.md)
-{{ Fill in the Description }}
+Gets the list of available .gitignore templates, or their content, from GitHub.
 
 ### [Get-GitHubIssue](Get-GitHubIssue.md)
-{{ Fill in the Description }}
+Retrieve Issues from GitHub.
 
 ### [Get-GitHubIssueComment](Get-GitHubIssueComment.md)
-{{ Fill in the Description }}
+
 
 ### [Get-GitHubIssueTimeline](Get-GitHubIssueTimeline.md)
-{{ Fill in the Description }}
+Retrieves various events that occur around an issue or pull request on GitHub.
 
 ### [Get-GitHubLabel](Get-GitHubLabel.md)
-{{ Fill in the Description }}
+Retrieve label(s) of a given GitHub repository.
 
 ### [Get-GitHubLicense](Get-GitHubLicense.md)
-{{ Fill in the Description }}
+Gets a license list or license content from GitHub.
 
 ### [Get-GitHubMilestone](Get-GitHubMilestone.md)
-{{ Fill in the Description }}
+
 
 ### [Get-GitHubOrganizationMember](Get-GitHubOrganizationMember.md)
-{{ Fill in the Description }}
+Retrieve list of members within an organization.
 
 ### [Get-GitHubPathTraffic](Get-GitHubPathTraffic.md)
-{{ Fill in the Description }}
+Get the top 10 popular contents over the last 14 days for a given GitHub repository.
 
 ### [Get-GitHubProject](Get-GitHubProject.md)
-{{ Fill in the Description }}
+
 
 ### [Get-GitHubProjectCard](Get-GitHubProjectCard.md)
-{{ Fill in the Description }}
+
 
 ### [Get-GitHubProjectColumn](Get-GitHubProjectColumn.md)
-{{ Fill in the Description }}
+
 
 ### [Get-GitHubPullRequest](Get-GitHubPullRequest.md)
-{{ Fill in the Description }}
+Retrieve the pull requests in the specified repository.
+
+### [Get-GitHubRateLimit](Get-GitHubRateLimit.md)
+Gets the current rate limit status for the GitHub API based on the currently configured
+authentication (Access Token).
 
 ### [Get-GitHubReaction](Get-GitHubReaction.md)
-{{ Fill in the Description }}
+Retrieve reactions of a given GitHub Issue or Pull Request.
 
 ### [Get-GitHubReferrerTraffic](Get-GitHubReferrerTraffic.md)
-{{ Fill in the Description }}
+Get the top 10 referrers over the last 14 days for a given GitHub repository.
 
 ### [Get-GitHubRelease](Get-GitHubRelease.md)
-{{ Fill in the Description }}
+Retrieves information about a release or list of releases on GitHub.
 
 ### [Get-GitHubReleaseAsset](Get-GitHubReleaseAsset.md)
-{{ Fill in the Description }}
+Gets a a list of assets for a release, or downloads a single release asset.
 
 ### [Get-GitHubRepository](Get-GitHubRepository.md)
-{{ Fill in the Description }}
+Retrieves information about a repository or list of repositories on GitHub.
 
 ### [Get-GitHubRepositoryBranch](Get-GitHubRepositoryBranch.md)
-{{ Fill in the Description }}
+Retrieve branches for a given GitHub repository.
 
 ### [Get-GitHubRepositoryBranchProtectionRule](Get-GitHubRepositoryBranchProtectionRule.md)
-{{ Fill in the Description }}
+Retrieve branch protection rules for a given GitHub repository.
 
 ### [Get-GitHubRepositoryCollaborator](Get-GitHubRepositoryCollaborator.md)
-{{ Fill in the Description }}
+Retrieve list of collaborators for a given repository.
 
 ### [Get-GitHubRepositoryContributor](Get-GitHubRepositoryContributor.md)
-{{ Fill in the Description }}
+Retrieve list of contributors for a given repository.
 
 ### [Get-GitHubRepositoryFork](Get-GitHubRepositoryFork.md)
-{{ Fill in the Description }}
+Gets the list of forks of the specified repository on GitHub.
 
 ### [Get-GitHubRepositoryLanguage](Get-GitHubRepositoryLanguage.md)
-{{ Fill in the Description }}
+Retrieves a list of the programming languages used in a repository on GitHub.
 
 ### [Get-GitHubRepositoryTag](Get-GitHubRepositoryTag.md)
-{{ Fill in the Description }}
+Retrieves tags for a repository on GitHub.
 
 ### [Get-GitHubRepositoryTopic](Get-GitHubRepositoryTopic.md)
-{{ Fill in the Description }}
+Retrieves information about a repository on GitHub.
 
 ### [Get-GitHubTeam](Get-GitHubTeam.md)
-{{ Fill in the Description }}
+Retrieve a team or teams within an organization or repository on GitHub.
 
 ### [Get-GitHubTeamMember](Get-GitHubTeamMember.md)
-{{ Fill in the Description }}
+Retrieve list of team members within an organization.
 
 ### [Get-GitHubUser](Get-GitHubUser.md)
-{{ Fill in the Description }}
+Retrieves information about the specified user on GitHub.
 
 ### [Get-GitHubUserContextualInformation](Get-GitHubUserContextualInformation.md)
-{{ Fill in the Description }}
+Retrieves contextual information about the specified user on GitHub.
 
 ### [Get-GitHubViewTraffic](Get-GitHubViewTraffic.md)
-{{ Fill in the Description }}
+Get the total number of views and breakdown per day or week for the last 14 days for the
+given GitHub Repository.
+
+### [Group-GitHubIssue](Group-GitHubIssue.md)
+Groups the provided issues based on the specified grouping criteria.
+
+### [Group-GitHubPullRequest](Group-GitHubPullRequest.md)
+Groups the provided pull requests based on the specified grouping criteria.
 
 ### [Initialize-GitHubLabel](Initialize-GitHubLabel.md)
-{{ Fill in the Description }}
+Replaces the entire set of Labels on the given GitHub repository to match the provided list
+of Labels.
+
+### [Invoke-GHRestMethod](Invoke-GHRestMethod.md)
+A wrapper around Invoke-WebRequest that understands the GitHub API.
+
+### [Invoke-GHRestMethodMultipleResult](Invoke-GHRestMethodMultipleResult.md)
+A special-case wrapper around Invoke-GHRestMethod that understands GET URI's
+which support the 'top' and 'max' parameters.
+
+### [Join-GitHubUri](Join-GitHubUri.md)
+Combines the provided repository elements into a repository URL.
 
 ### [Lock-GitHubIssue](Lock-GitHubIssue.md)
-{{ Fill in the Description }}
+Lock an Issue or Pull Request conversation on GitHub.
 
 ### [Move-GitHubProjectCard](Move-GitHubProjectCard.md)
-{{ Fill in the Description }}
+
 
 ### [Move-GitHubProjectColumn](Move-GitHubProjectColumn.md)
-{{ Fill in the Description }}
+
 
 ### [Move-GitHubRepositoryOwnership](Move-GitHubRepositoryOwnership.md)
-{{ Fill in the Description }}
+Changes the ownership of a repository on GitHub.
 
 ### [New-GitHubGist](New-GitHubGist.md)
-{{ Fill in the Description }}
+Creates a new gist on GitHub.
 
 ### [New-GitHubGistComment](New-GitHubGistComment.md)
-{{ Fill in the Description }}
+Creates a new comment on the specified gist from GitHub.
 
 ### [New-GitHubIssue](New-GitHubIssue.md)
-{{ Fill in the Description }}
+Create a new Issue on GitHub.
 
 ### [New-GitHubIssueComment](New-GitHubIssueComment.md)
-{{ Fill in the Description }}
+
 
 ### [New-GitHubLabel](New-GitHubLabel.md)
-{{ Fill in the Description }}
+Create a new label on a given GitHub repository.
 
 ### [New-GitHubMilestone](New-GitHubMilestone.md)
-{{ Fill in the Description }}
+
 
 ### [New-GitHubProject](New-GitHubProject.md)
-{{ Fill in the Description }}
+
 
 ### [New-GitHubProjectCard](New-GitHubProjectCard.md)
-{{ Fill in the Description }}
+
 
 ### [New-GitHubProjectColumn](New-GitHubProjectColumn.md)
-{{ Fill in the Description }}
+
 
 ### [New-GitHubPullRequest](New-GitHubPullRequest.md)
-{{ Fill in the Description }}
+Create a new pull request in the specified repository.
 
 ### [New-GitHubRelease](New-GitHubRelease.md)
-{{ Fill in the Description }}
+Create a new release for a repository on GitHub.
 
 ### [New-GitHubReleaseAsset](New-GitHubReleaseAsset.md)
-{{ Fill in the Description }}
+Uploads a new asset for a release on GitHub.
 
 ### [New-GitHubRepository](New-GitHubRepository.md)
-{{ Fill in the Description }}
+Creates a new repository on GitHub.
 
 ### [New-GitHubRepositoryBranch](New-GitHubRepositoryBranch.md)
-{{ Fill in the Description }}
+Creates a new branch for a given GitHub repository.
 
 ### [New-GitHubRepositoryBranchProtectionRule](New-GitHubRepositoryBranchProtectionRule.md)
-{{ Fill in the Description }}
+Creates a branch protection rule for a branch on a given GitHub repository.
 
 ### [New-GitHubRepositoryFork](New-GitHubRepositoryFork.md)
-{{ Fill in the Description }}
+Creates a new fork of a repository on GitHub.
 
 ### [New-GitHubRepositoryFromTemplate](New-GitHubRepositoryFromTemplate.md)
-{{ Fill in the Description }}
+Creates a new repository on GitHub from a template repository.
+
+### [New-GitHubTeam](New-GitHubTeam.md)
+Creates a team within an organization on GitHub.
+
+### [Remove-GitHubAssignee](Remove-GitHubAssignee.md)
+
 
 ### [Remove-GitHubGist](Remove-GitHubGist.md)
-{{ Fill in the Description }}
+Removes/deletes a gist from GitHub.
 
 ### [Remove-GitHubGistComment](Remove-GitHubGistComment.md)
-{{ Fill in the Description }}
+Removes/deletes a comment from a gist on GitHub.
+
+### [Remove-GitHubGistFile](Remove-GitHubGistFile.md)
+Removes one or more files from an existing gist on GitHub.
 
 ### [Remove-GitHubGistStar](Remove-GitHubGistStar.md)
-{{ Fill in the Description }}
+Unstar a gist from GitHub.
 
 ### [Remove-GitHubIssueComment](Remove-GitHubIssueComment.md)
-{{ Fill in the Description }}
+
 
 ### [Remove-GitHubIssueLabel](Remove-GitHubIssueLabel.md)
-{{ Fill in the Description }}
+
 
 ### [Remove-GitHubLabel](Remove-GitHubLabel.md)
-{{ Fill in the Description }}
+Deletes a label from a given GitHub repository.
 
 ### [Remove-GitHubMilestone](Remove-GitHubMilestone.md)
-{{ Fill in the Description }}
+
 
 ### [Remove-GitHubProject](Remove-GitHubProject.md)
-{{ Fill in the Description }}
+
 
 ### [Remove-GitHubProjectCard](Remove-GitHubProjectCard.md)
-{{ Fill in the Description }}
+
 
 ### [Remove-GitHubProjectColumn](Remove-GitHubProjectColumn.md)
-{{ Fill in the Description }}
+
 
 ### [Remove-GitHubReaction](Remove-GitHubReaction.md)
-{{ Fill in the Description }}
+Removes a reaction on a given GitHub Issue or Pull Request.
 
 ### [Remove-GitHubRelease](Remove-GitHubRelease.md)
-{{ Fill in the Description }}
+Removes a release from a repository on GitHub.
 
 ### [Remove-GitHubReleaseAsset](Remove-GitHubReleaseAsset.md)
-{{ Fill in the Description }}
+Removes an asset from a release on GitHub.
 
 ### [Remove-GitHubRepository](Remove-GitHubRepository.md)
-{{ Fill in the Description }}
+Removes/deletes a repository from GitHub.
 
 ### [Remove-GitHubRepositoryBranch](Remove-GitHubRepositoryBranch.md)
-{{ Fill in the Description }}
+Removes a branch from a given GitHub repository.
 
 ### [Remove-GitHubRepositoryBranchProtectionRule](Remove-GitHubRepositoryBranchProtectionRule.md)
-{{ Fill in the Description }}
+Remove branch protection rules from a given GitHub repository.
 
 ### [Remove-GitHubTeam](Remove-GitHubTeam.md)
-{{ Fill in the Description }}
+Removes a team from an organization on GitHub.
 
 ### [Rename-GitHubGistFile](Rename-GitHubGistFile.md)
-{{ Fill in the Description }}
+Renames a file in a gist on GitHub.
 
 ### [Rename-GitHubRepository](Rename-GitHubRepository.md)
-{{ Fill in the Description }}
+Rename a GitHub repository
 
 ### [Rename-GitHubTeam](Rename-GitHubTeam.md)
-{{ Fill in the Description }}
+Renames a team within an organization on GitHub.
+
+### [Reset-GitHubConfiguration](Reset-GitHubConfiguration.md)
+Clears out the user's configuration file and configures this session with all default
+configuration values.
+
+### [Restore-GitHubConfiguration](Restore-GitHubConfiguration.md)
+Sets the specified file to be the user's configuration file.
+
+### [Set-GitHubAuthentication](Set-GitHubAuthentication.md)
+Allows the user to configure the API token that should be used for authentication
+with the GitHub API.
+
+### [Set-GitHubConfiguration](Set-GitHubConfiguration.md)
+Change the value of a configuration property for the PowerShellForGitHub module,
+for the session only, or globally for this user.
 
 ### [Set-GitHubContent](Set-GitHubContent.md)
-{{ Fill in the Description }}
+Sets the contents of a file or directory in a repository on GitHub.
 
 ### [Set-GitHubGist](Set-GitHubGist.md)
-{{ Fill in the Description }}
+Updates a gist on GitHub.
 
 ### [Set-GitHubGistComment](Set-GitHubGistComment.md)
-{{ Fill in the Description }}
+Edits a comment on the specified gist from GitHub.
+
+### [Set-GitHubGistFile](Set-GitHubGistFile.md)
+Updates content of file(s) in an existing gist on GitHub,
+or adds them if they aren't already part of the gist.
 
 ### [Set-GitHubGistStar](Set-GitHubGistStar.md)
-{{ Fill in the Description }}
+Changes the starred state of a gist on GitHub for the current authenticated user.
 
 ### [Set-GitHubIssue](Set-GitHubIssue.md)
-{{ Fill in the Description }}
+Updates an Issue on GitHub.
 
 ### [Set-GitHubIssueComment](Set-GitHubIssueComment.md)
-{{ Fill in the Description }}
+
+
+### [Set-GitHubIssueLabel](Set-GitHubIssueLabel.md)
+
 
 ### [Set-GitHubLabel](Set-GitHubLabel.md)
-{{ Fill in the Description }}
+Updates an existing label on a given GitHub repository.
 
 ### [Set-GitHubMilestone](Set-GitHubMilestone.md)
-{{ Fill in the Description }}
+
+
+### [Set-GitHubProfile](Set-GitHubProfile.md)
+Updates profile information for the current authenticated user on GitHub.
 
 ### [Set-GitHubProject](Set-GitHubProject.md)
-{{ Fill in the Description }}
+
 
 ### [Set-GitHubProjectCard](Set-GitHubProjectCard.md)
-{{ Fill in the Description }}
+
 
 ### [Set-GitHubProjectColumn](Set-GitHubProjectColumn.md)
-{{ Fill in the Description }}
+
 
 ### [Set-GitHubReaction](Set-GitHubReaction.md)
-{{ Fill in the Description }}
+Sets a reaction of a given GitHub Issue or Pull Request.
 
 ### [Set-GitHubRelease](Set-GitHubRelease.md)
-{{ Fill in the Description }}
+Edits a release for a repository on GitHub.
 
 ### [Set-GitHubReleaseAsset](Set-GitHubReleaseAsset.md)
-{{ Fill in the Description }}
+Edits an existing asset for a release on GitHub.
 
 ### [Set-GitHubRepository](Set-GitHubRepository.md)
-{{ Fill in the Description }}
+Updates the details of an existing repository on GitHub.
+
+### [Set-GitHubRepositoryTopic](Set-GitHubRepositoryTopic.md)
+Replaces all topics for a repository on GitHub.
 
 ### [Set-GitHubTeam](Set-GitHubTeam.md)
-{{ Fill in the Description }}
+Updates a team within an organization on GitHub.
 
 ### [Split-GitHubUri](Split-GitHubUri.md)
-{{ Fill in the Description }}
+Extracts the relevant elements of a GitHub repository Uri and returns the requested element.
 
 ### [Test-GitHubAssignee](Test-GitHubAssignee.md)
-{{ Fill in the Description }}
+
+
+### [Test-GitHubAuthenticationConfigured](Test-GitHubAuthenticationConfigured.md)
+Indicates if a GitHub API Token has been configured for this module via Set-GitHubAuthentication.
 
 ### [Test-GitHubGistStar](Test-GitHubGistStar.md)
-{{ Fill in the Description }}
+Checks if a gist from GitHub is starred.
 
 ### [Test-GitHubOrganizationMember](Test-GitHubOrganizationMember.md)
-{{ Fill in the Description }}
+Check to see if a user is a member of an organization.
 
 ### [Test-GitHubRepositoryVulnerabilityAlert](Test-GitHubRepositoryVulnerabilityAlert.md)
-{{ Fill in the Description }}
+Retrieves the status of vulnerability alerts for a repository on GitHub.
 
 ### [Unlock-GitHubIssue](Unlock-GitHubIssue.md)
-{{ Fill in the Description }}
+Unlocks an Issue or Pull Request conversation on GitHub.
 
