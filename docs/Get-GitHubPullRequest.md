@@ -45,7 +45,7 @@ $pullRequests = Get-GitHubPullRequest -OwnerName microsoft -RepositoryName Power
 
 ### -AccessToken
 If provided, this will be used as the AccessToken for authentication with the
-REST Api. 
+REST Api.
 Otherwise, will attempt to use the configured value or will run unauthenticated.
 
 ```yaml
@@ -122,7 +122,7 @@ Accept wildcard characters: False
 ```
 
 ### -PullRequest
-The specific pull request id to return back. 
+The specific pull request id to return back.
 If not supplied, will return back all
 pull requests for the specified Repository.
 

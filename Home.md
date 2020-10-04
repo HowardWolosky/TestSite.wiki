@@ -11,7 +11,7 @@ Locale: en-US
 {{ Fill in the Description }}
 
 ## PowerShellForGitHub Cmdlets
-### [Add-GitHubAssignee](Add-GitHubAssignee.md)
+### [Add-GitHubAssignee](docs/Add-GitHubAssignee)
 
 
 ### [Add-GitHubGistStar](Add-GitHubGistStar.md)
