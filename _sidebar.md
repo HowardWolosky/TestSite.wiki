@@ -1,5 +1,7 @@
 ## PowerShellForGitHub
 
+[Wiki Home](home)
+
 <!-- startDocs -->
 ### Docs
 
