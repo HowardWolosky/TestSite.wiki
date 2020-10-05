@@ -1,6 +1,6 @@
 <!-- startDocs -->
 
-[Back to [PowerShellForGitHub](moduleRoot)]
+[Back to [PowerShellForGitHub](PowerShellForGitHub)]
 
 <!-- endDocs -->
 

@@ -3,7 +3,7 @@
 <!-- startDocs -->
 ### Docs
 
-[PowerShellForGitHub](moduleRoot)
+[PowerShellForGitHub](PowerShellForGitHub)
 
 #### Functions
 

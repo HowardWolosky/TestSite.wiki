@@ -1,6 +1,6 @@
 <!-- startDocs -->
 
-[Full Module Documentation](moduleRoot)
+[Full Module Documentation](PowerShellForGitHub)
 
 <!-- endDocs -->
 
